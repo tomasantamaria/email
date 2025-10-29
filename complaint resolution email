@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STYLO — Issue Resolved</title>
+<style>
+  body { margin:0; font-family:'Inter',Arial,sans-serif; background:#f8f9fa; color:#333; }
+  .container { max-width:600px; margin:0 auto; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 5px 18px rgba(0,0,0,0.05); }
+  .header { background:#c60013; color:#fff; text-align:center; padding:24px 16px; }
+  .header h1 { margin:0; font-size:22px; }
+  .content { padding:24px 20px; line-height:1.6; font-size:16px; }
+  .btn { display:inline-block; background:#c60013; color:#fff !important; text-decoration:none; padding:12px 24px; border-radius:8px; font-weight:600; margin-top:16px; }
+  .footer { text-align:center; color:#777; font-size:13px; padding:16px 10px; background:#f2f3f5; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>We’ve Resolved Your Request</h1>
+      <p style="margin:6px 0 0;font-size:14px;">Thank you for your patience</p>
+    </div>
+    <div class="content">
+      <p>Hi <strong>[Name]</strong>,</p>
+      <p>Thank you for bringing this to our attention. We’ve reviewed your case regarding <strong>[brief issue summary]</strong> and have taken the following steps:</p>
+      <ul>
+        <li>[Action 1 — e.g., updated your catalog integration]</li>
+        <li>[Action 2 — e.g., verified your dashboard analytics accuracy]</li>
+      </ul>
+      <p>Your STYLO dashboard and AI recognition tools are now fully operational.</p>
+      <p>As a gesture of appreciation, we’ve added <strong>[optional benefit — e.g., one month of premium analytics]</strong> to your account.</p>
+      <p>At STYLO, we’re committed to delivering reliable, data-driven innovation — and your feedback helps us get there.</p>
+      <p><a href="mailto:support@stylo.ai" class="btn">Contact Support</a></p>
+      <p>Warm regards,<br><strong>The STYLO Client Success Team</strong></p>
+    </div>
+    <div class="footer">
+      © <span id="year"></span> STYLO — AI Fashion Finder<br>
+      <a href="#" style="color:#c60013;text-decoration:none;">Visit our site</a> | <a href="mailto:support@stylo.ai" style="color:#c60013;text-decoration:none;">support@stylo.ai</a>
+    </div>
+  </div>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
